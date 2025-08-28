@@ -1,0 +1,41 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #18181b;
+  min-height: 90vh;
+  padding: 4rem 5vw;
+  color: #fff;
+}
+
+.textSection {
+  flex: 1.3;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.textSection h1 {
+  margin-bottom: 1.5rem;
+}
+
+.textSection a {
+  color: #21d4fd;
+  text-decoration: none;
+}
+
+.textSection a:hover {
+  text-decoration: underline;
+}
+
+.imageSection {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.profileImage {
+  border-radius: 14px;
+  object-fit: cover;
+  max-width: 350px;
+  max-height: 500px;
+}
